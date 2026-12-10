@@ -51,10 +51,11 @@ Follow the `// TODO` comments in each file.
 
 ## What to submit 📸
 
-Upload these screenshots:
+Upload these four screenshots:
 
 1. **The running app** at `http://localhost:3000` — showing the greeting and at least two different product cards.
 2. **Your `ProductCard.tsx`** code — the typed props (`type Props = { ... }`) and the destructured parameter.
-3. **Your Pull Request** on your own fork — showing the PR page (`feature/typed-props` → your `main`).
+3. **Your `app/page.tsx`** code — `Greeting` with a `name`, and `ProductCard` used at least twice with different data (numbers and booleans in braces).
+4. **Your Pull Request** on your own fork — showing the PR page (`feature/typed-props` → your `main`).
 
 > Tip: if TypeScript underlines something red, hover over it — the error tells you exactly which prop is wrong, missing, or misspelled. That's typed props doing their job.

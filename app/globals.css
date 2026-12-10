@@ -23,5 +23,6 @@ main {
 .card h3 { margin: 0 0 6px; color: #1f4e78; }
 .card p { margin: 4px 0; }
 .price { font-weight: 700; color: #12a150; }
-.todo { color: #c0353a; font-style: italic; }
+.stock-status { color: #16834a; font-weight: 600; }
+.stock-status.sold-out { color: #c0353a; }
 @media (max-width: 560px) { .cards { grid-template-columns: 1fr; } }
